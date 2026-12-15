@@ -1,0 +1,20 @@
+# Environment and secret files
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.p12
+*.pfx
+*secret*
+*credentials*
+
+# Logs and OS/editor files
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependencies and temporary build artifacts
+node_modules/
+temp_*
